@@ -1,0 +1,63 @@
+{
+  "app": "GridCourier",
+  "package": "com.GridCourierMNG.GridCourier",
+  "remoteConfig": "https://api2.blwsmartware.net/N334.json",
+  "products": [
+    {
+      "productId": "gc_pack_1",
+      "type": "consumable",
+      "coins": 50
+    },
+    {
+      "productId": "gc_pack_2",
+      "type": "consumable",
+      "coins": 100
+    },
+    {
+      "productId": "gc_pack_3",
+      "type": "consumable",
+      "coins": 200
+    },
+    {
+      "productId": "gc_pack_4",
+      "type": "consumable",
+      "coins": 350
+    },
+    {
+      "productId": "gc_pack_5",
+      "type": "consumable",
+      "coins": 500
+    },
+    {
+      "productId": "gc_pack_6",
+      "type": "consumable",
+      "coins": 750
+    },
+    {
+      "productId": "gc_pack_7",
+      "type": "consumable",
+      "coins": 1000
+    },
+    {
+      "productId": "gc_pack_8",
+      "type": "consumable",
+      "coins": 1500
+    },
+    {
+      "productId": "gc_pack_9",
+      "type": "consumable",
+      "coins": 2200
+    },
+    {
+      "productId": "gc_pack_10",
+      "type": "consumable",
+      "coins": 3000
+    },
+    {
+      "productId": "gc_goldrush",
+      "type": "non-consumable",
+      "title": "Goldrush",
+      "enabled": true
+    }
+  ]
+}
